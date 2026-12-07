@@ -1,0 +1,8 @@
+{
+  "appId": "com.oleg.unlimitedclaude",
+  "appName": "Unlimited Claude",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
